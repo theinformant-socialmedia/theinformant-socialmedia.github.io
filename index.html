@@ -1,28 +1,75 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Informant AI – Quellen</title><meta name="robots" content="index,follow">
-<style>
-:root{--bg:#0F1A2C;--text:#F3EEE5;--neben:#98A4B8;--linie:#2A3953;--gruen:#3FB27F;--gelb:#E8B83A;--rot:#E2574C}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
-main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
-a{color:var(--text)}
-.marke{font:700 20px/1.2 Georgia,"Source Serif 4",serif;text-decoration:none}
-.marke span{font:600 12px/1 -apple-system,sans-serif;letter-spacing:.2em;color:var(--neben);margin-left:8px}
-h1{font:700 30px/1.2 Georgia,"Source Serif 4",serif;margin:24px 0 8px}
-h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--neben);margin:32px 0 8px}
-.meta{color:var(--neben);font-size:15px}
-.label{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;color:#0F1A2C}
-.label.bestaetigt{background:var(--gruen)}.label.angekuendigt{background:var(--gelb)}.label.geruecht{background:var(--rot)}
-.karte{border:1px solid var(--linie);border-radius:12px;padding:16px;margin:12px 0}
-.zahl{font:700 44px/1 Georgia,serif}
-ul{padding-left:20px}li{margin:6px 0;overflow-wrap:anywhere}
-img{max-width:100%;height:auto;border-radius:8px;border:1px solid var(--linie)}
-.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-footer{margin-top:48px;color:var(--neben);font-size:14px;border-top:1px solid var(--linie);padding-top:16px}
-.liste a{display:block;text-decoration:none;padding:14px 0;border-bottom:1px solid var(--linie)}
-.liste .datum{color:var(--neben);font-size:14px}
-</style></head>
-<body><main><a class="marke" href="./">The Informant<span>AI</span></a>
-<h1>Quellen zu jedem Post</h1><p class="meta">Täglich die eine wichtige KI-Entwicklung – hier findest du zu jedem Post alle geprüften Quellen.</p><div class="liste"><p>Noch keine Posts.</p></div><script>document.querySelectorAll('[data-ab]').forEach(function(a){if(Date.parse(a.dataset.ab)>Date.now())a.remove()});</script>
-<footer>Recherchiert von KI-Agenten, geprüft von einem Menschen. Fehler entdeckt? Schreib uns auf Instagram @theinformant.ai – Korrekturen werden hier und im Post vermerkt.</footer></main></body></html>
+<title>The Informant AI – die eine KI-Entwicklung des Tages</title><meta name="robots" content="index,follow">
+<meta name="description" content="Die eine KI-Entwicklung des Tages – geprüft und verständlich erklärt. Recherchiert von KI-Agenten, geprüft von einem Menschen.">
+<link rel="stylesheet" href="/stil.css"></head>
+<body><header class="kopf"><div class="innen"><a class="marke" href="/"><b>The Informant</b><i>AI</i></a><nav class="nav"><a href="/posts/">Posts</a><a href="/so-arbeiten-wir/">So arbeiten wir</a><a class="knopf" href="https://www.instagram.com/theinformant.ai/" rel="noopener">@theinformant.ai ↗</a></nav></div></header>
+<main><section class="hero"><div class="innen">
+<div><p class="ueberzeile">KI-News auf Deutsch · ein Post pro Tag</p>
+<h1>Die eine KI-Entwicklung des Tages – geprüft und verständlich erklärt.</h1>
+<p class="lead">Zu Künstlicher Intelligenz erscheinen jeden Tag unzählige Meldungen. The Informant AI wählt daraus die eine Entwicklung aus,
+die für viele wichtig ist, und erklärt sie dir in einem kurzen Instagram-Post auf Deutsch. Weniger Lärm, mehr Überblick.</p>
+<div class="knoepfe"><a class="knopf voll" href="/posts/">Alle Posts mit Quellen</a><a class="knopf rand" href="https://www.instagram.com/theinformant.ai/" rel="noopener">Auf Instagram folgen ↗</a></div>
+<p class="hinweis"><span class="ki">KI</span>Recherchiert von KI-Agenten, geprüft von einem Menschen.</p></div>
+<div class="aktuell" id="neuester-post"><div class="kennung"><span>Neuester Post</span></div><div class="leer-karte"><b>The Informant</b><i>AI</i><p>Der erste Post erscheint in Kürze.</p><a class="knopf voll" href="https://www.instagram.com/theinformant.ai/" rel="noopener">@theinformant.ai folgen ↗</a></div></div>
+</div></section>
+
+<section class="zahlen"><div class="innen">
+<div><b>≈ 40</b><span>Quellen werden täglich ausgewertet</span></div>
+<div><b>1</b><span>Post pro Tag – die wichtigste Entwicklung</span></div>
+<div><b>3</b><span>Status-Labels trennen Fakten von Ankündigungen</span></div>
+<div><b>0</b><span>Cookies, Tracking oder Werbung</span></div>
+</div></section>
+
+<section class="abschnitt"><div class="innen">
+<div class="abschnitt-kopf"><div><p class="ueberzeile">Arbeitsweise</p><h2>So entsteht ein Post</h2></div><a class="mehr" href="/so-arbeiten-wir/">Mehr zur Arbeitsweise →</a></div>
+<div class="schritte">
+<div class="schritt"><span class="nr">01</span><h3>Recherche</h3><p>KI-Agenten werten täglich rund 40 Quellen aus: Nachrichtenseiten, Fachmedien und offizielle Mitteilungen von Firmen und Behörden.</p></div>
+<div class="schritt"><span class="nr">02</span><h3>Prüfung</h3><p>Aussagen werden mit Quellen belegt. Wir gehen, wo möglich, auf die Originalquelle zurück. Viele Berichte über dieselbe Firmenmitteilung zählen als eine Quelle, nicht als viele.</p></div>
+<div class="schritt"><span class="nr">03</span><h3>Freigabe</h3><p>Jeder Post wird vor der Veröffentlichung redaktionell geprüft und freigegeben.</p></div>
+<div class="schritt"><span class="nr">04</span><h3>Offen gekennzeichnet</h3><p>Jeder Post trägt den Hinweis „Recherchiert von KI-Agenten, geprüft von einem Menschen.“</p></div>
+</div></div></section>
+
+<section class="abschnitt flaeche"><div class="innen">
+<div class="abschnitt-kopf"><div><p class="ueberzeile">Status-Labels</p><h2>Jede Aussage zeigt, wie sicher sie ist.</h2></div></div>
+<div class="labels">
+<div class="labelkarte bestaetigt"><span class="label bestaetigt gross"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Bestätigt</span><p>Passiert oder verfügbar und unabhängig nachvollziehbar.</p></div>
+<div class="labelkarte angekuendigt"><span class="label angekuendigt gross"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6.5V12l3.5 2"/></svg>Angekündigt</span><p>Offiziell von Firma oder Behörde, aber noch nicht da oder nicht unabhängig geprüft.</p></div>
+<div class="labelkarte geruecht"><span class="label geruecht gross"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.3 9.2a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2 1-1.2 1.9v.5"/><circle cx="12" cy="17.3" r=".6" fill="currentColor"/></svg>Gerücht</span><p>Keine offizielle Bestätigung, berichtet von einem etablierten Medium mit eigener Recherche.</p></div>
+</div></div></section>
+
+<section class="abschnitt" id="archiv" hidden><div class="innen">
+<div class="abschnitt-kopf"><div><p class="ueberzeile">Archiv</p><h2>Neueste Posts</h2><p>Zu jedem Post gibt es eine eigene Seite mit allen Quellen und Links.</p></div><a class="mehr" href="/posts/">Alle Posts →</a></div>
+<div class="karten" id="neueste-posts"></div>
+</div></section>
+
+<section class="band"><div class="innen">
+<div><p class="ueberzeile">Quellen und Korrekturen</p><h2>Nachprüfbar, auch im Nachhinein.</h2>
+<p>Fehler korrigieren wir sichtbar, mit Datum, auf der Quellen-Seite und im Post. Hinweise gern per Instagram-Nachricht oder E-Mail (siehe <a href="/impressum/">Impressum</a>).</p>
+<p class="klein">Wir recherchieren sorgfältig, Fehler können aber vorkommen. Die Inhalte sind keine Rechts-, Finanz- oder Anlageberatung.</p></div>
+<div><p class="ueberzeile">Folge uns</p><h2>Ein Kanal pro Thema.</h2>
+<div class="kanaele"><a class="kanal" href="https://www.instagram.com/theinformant.ai/" rel="noopener"><span><b>The Informant AI</b><small>Instagram · @theinformant.ai</small></span><span class="knopf voll">Folgen ↗</span></a>
+<div class="kanal geplant"><span><b>Weitere Themen</b><small>Weitere Kanäle zu anderen Themen sind geplant und erscheinen dann hier.</small></span></div></div></div>
+</div></section><script>(function(){if(!/^https?:$/.test(location.protocol))return;
+var L={"bestaetigt": "Bestätigt", "angekuendigt": "Angekündigt", "geruecht": "Gerücht"},I={"bestaetigt": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m7.5 12.5 3 3 6-6.5\"/></svg>", "angekuendigt": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6.5V12l3.5 2\"/></svg>", "geruecht": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.3 9.2a2.8 2.8 0 1 1 3.9 2.6c-.8.4-1.2 1-1.2 1.9v.5\"/><circle cx=\"12\" cy=\"17.3\" r=\".6\" fill=\"currentColor\"/></svg>"},M=["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function D(d){var t=d.split('-');return (+t[2])+'. '+M[+t[1]-1]+' '+t[0]}
+function Lb(l){return L[l]?'<span class="label '+l+'">'+I[l]+L[l]+'</span>':''}
+fetch('/posts.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(p){
+p=p.filter(function(x){return !x.ab||Date.parse(x.ab)<=Date.now()}).sort(function(a,b){return a.datum<b.datum?1:-1});if(!p.length)return;
+var x=p[0],u='/p/'+E(x.datum)+'/';document.getElementById('neuester-post').innerHTML='<div class="kennung"><span><span class="punkt"></span>Neuester Post</span><span>'+D(x.datum)+'</span></div><a href="'+u+'"><img src="'+u+E(x.bild||'01.jpg')+'" alt="Slide 1 des neuesten Posts" width="1080" height="1350"></a><h3>'+E(x.titel)+'</h3><a class="weiter" href="'+u+'">Quellen zu diesem Post →</a>';
+document.getElementById('neueste-posts').innerHTML=p.slice(0,3).map(function(x){var u='/p/'+E(x.datum)+'/';return '<a class="karte" href="'+u+'"><div class="bild"><img src="'+u+E(x.bild||'01.jpg')+'" alt="" loading="lazy" width="1080" height="1350"></div><div class="text"><div class="meta"><span>'+D(x.datum)+'</span>'+Lb(x.label)+'</div><h3>'+E(x.titel)+'</h3><span class="quellen">'+(x.slides?x.slides+' Slides · ':'')+'Quellen ansehen →</span></div></a>'}).join('');
+document.getElementById('archiv').hidden=false}).catch(function(){})})();</script></main>
+<footer class="fuss"><div class="innen"><div class="spalten">
+<div><a class="marke" href="/"><b>The Informant</b><i>AI</i></a>
+<p>Die eine KI-Entwicklung des Tages – geprüft und verständlich erklärt. <span class="ki">KI</span> Recherchiert von KI-Agenten, geprüft von einem Menschen.</p></div>
+<div><h4>Inhalte</h4><ul><li><a href="/posts/">Alle Posts mit Quellen</a></li><li><a href="/so-arbeiten-wir/">So arbeiten wir</a></li><li><a href="/so-arbeiten-wir/#labels">Status-Labels</a></li></ul></div>
+<div><h4>Kontakt</h4><ul><li><a href="https://www.instagram.com/theinformant.ai/" rel="noopener">Instagram</a></li><li><a href="/impressum/">E-Mail (siehe Impressum)</a></li><li><a href="/so-arbeiten-wir/#korrekturen">Fehler melden</a></li></ul></div>
+<div><h4>Rechtliches</h4><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></div>
+</div><div class="unten"><span>Fehler entdeckt? Schreib uns auf Instagram @theinformant.ai – Korrekturen werden hier und im Post vermerkt.</span>
+<span>Keine Cookies · kein Tracking</span></div></div></footer>
+<script>(function(){var l=[].slice.call(document.querySelectorAll('.seitennav a[href^="#"]'));if(!l.length)return;
+var z=l.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+function f(){var i=0;z.forEach(function(s,k){if(s&&s.getBoundingClientRect().top<=140)i=k});
+if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)i=z.length-1;
+l.forEach(function(a,k){a.classList.toggle('an',k===i)})}
+window.addEventListener('scroll',f,{passive:true});f()})();</script></body></html>
