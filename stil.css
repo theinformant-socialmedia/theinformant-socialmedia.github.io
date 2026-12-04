@@ -109,6 +109,8 @@ h2{font:800 60px/.95 var(--cond);font-variation-settings:"wdth" 75,"opsz" 96;mar
 .labels.eins .labelblock{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:center}
 .labels.eins .labelblock p{margin:0}
 .labels.eins .label.gross .wort{font-size:32px}
+.labels.wissen-zeile{grid-template-columns:1fr;margin-top:40px}
+.labels.wissen-zeile p{max-width:760px}
 .zitat{margin:64px 0 0;font:500 32px/1.45 var(--serif);max-width:900px}
 .zitat .hl{background:linear-gradient(transparent 62%,rgba(244,190,62,.62) 62% 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 3px}
 .zitat .gm{font:800 44px/1 var(--serif);color:var(--gelb-text);vertical-align:-.04em;margin:0 8px}
