@@ -41,6 +41,8 @@ img{max-width:100%;height:auto;display:block}
 .marke{text-decoration:none;color:var(--creme);font:800 22px/1 var(--cond);font-variation-settings:"wdth" 75;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
 .marke b{font-weight:800}
 .marke .ai{color:var(--kanal);margin-left:.45em}
+.kopf .marke{display:inline-flex;align-items:center}
+.marke-logo{height:30px;width:auto;flex:none;margin-right:12px;fill:currentColor}  /* Dach-Logo Band-Knoten (Rico 05.12.2026) */
 .nav{display:flex;align-items:center;gap:32px;font:700 16px/1 var(--cond);letter-spacing:.12em;text-transform:uppercase}
 .nav a{text-decoration:none;color:var(--creme);padding:6px 0;border-bottom:2px solid transparent}
 .nav a.aktiv{border-bottom-color:var(--kanal)}
@@ -69,7 +71,7 @@ h1{font:800 88px/.92 var(--cond);font-variation-settings:"wdth" 75,"opsz" 96;let
 .aktuell a.weiter{font:800 15px/1 var(--cond);font-variation-settings:"wdth" 75;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px}
 .leer-karte{border:1.5px solid var(--linie-dunkel);border-radius:6px;padding:40px 28px 34px;text-align:center;background:rgba(8,15,28,.45)}
 .leer-karte .mann{width:150px;height:150px;border-radius:50%;overflow:hidden;margin:0 auto 26px;background:var(--nacht);box-shadow:0 0 80px rgba(255,236,200,.16)}
-.leer-karte .schatten{width:100%;height:100%;display:block}
+.leer-karte .logo-kreis{width:100%;height:100%;display:block}
 .leer-karte b{display:block;font:800 40px/1 var(--cond);font-variation-settings:"wdth" 75;letter-spacing:.04em;text-transform:uppercase}
 .leer-karte .ai{display:block;font:800 16px/1 var(--cond);letter-spacing:.4em;color:var(--kanal);margin:12px 0 22px}
 .leer-karte p{color:var(--creme-text);margin:0 0 24px}
@@ -135,7 +137,7 @@ h2{font:800 60px/.95 var(--cond);font-variation-settings:"wdth" 75,"opsz" 96;mar
 /* ---------- Abschluss-Band (zentriert, Licht mittig von oben) ---------- */
 .band{padding:120px 0 100px;text-align:center}
 .band .mann{width:170px;height:170px;border-radius:50%;overflow:hidden;margin:0 auto 34px;background:var(--nacht);box-shadow:0 0 100px rgba(255,236,200,.2)}
-.band .schatten{width:100%;height:100%;display:block}
+.band .logo-kreis{width:100%;height:100%;display:block}
 .band h2{font-size:72px}
 .band p{font-size:21px;line-height:1.55;color:var(--creme-text);max-width:660px;margin:22px auto 0}
 .band p.klein{font-size:16px;color:var(--creme-neben);margin-top:14px}
@@ -230,6 +232,7 @@ h2{font:800 60px/.95 var(--cond);font-variation-settings:"wdth" 75,"opsz" 96;mar
   .innen{padding:0 20px}
   .kopf .innen{height:72px}
   .marke{font-size:18px}
+  .marke-logo{height:26px;margin-right:10px}
   .nav{gap:18px;font-size:14px}
   .nav .knopf{display:none}
   .hero{padding-top:110px}
